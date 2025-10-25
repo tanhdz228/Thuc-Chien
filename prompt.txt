@@ -1,0 +1,65 @@
+Language: Vietnamese. Use Unicode text exactly as provided with full Vietnamese diacritics (đ, ă, â, ê, ô, ơ, ư, ắ, ặ, ễ, ộ, ờ, ử, etc.). 
+Do not transliterate or remove diacritics. 
+Typography must use a Vietnamese-capable font family such as “Noto Sans” / “Noto Serif” / “Be Vietnam Pro” / “Roboto” with full Vietnamese glyph coverage. 
+If a font is unavailable, do NOT substitute or romanize; keep spaces for text and render vector boxes/placeholders so that text can be overlaid later.
+
+Design one-page infographic large print size 2m x 1m, 7874 x 3937 pixel in the style of an official gorvernment poster: 
+- Light background, balance three-column layout, generous margins, prominent title, high-legibility text readable from a distance, minimal icons
+- Primary color: Blue and White, light green accents,avoid overly harsh color. Ensure strong outdoor contrast.
+
+Do not include any text. Leave a clear, empty space or subtle placeholder area of all the content. The content just to make a clear look, how to appropriate design.
+Title: "LUẬT BẢO VỆ DỮ LIỆU CÁ NHÂN 2025 (Luật số 91/2025/QH15)"
+
+Subtitle: "Hiệu lực: 01/01/2026 - Áp dụng cho cơ quan, tổ chức, cá nhân xử lý dữ liệu tại Việt Nam
+
+Column 1 - Khái niệm và nguyên tắc
+1) DỮ LIỆU CÁ NHÂN LÀ GÌ?
+• Dữ liệu xác định hoặc giúp xác định một con người; gồm dữ liệu cơ bản & dữ liệu nhạy cảm.
+• Dữ liệu đã khử nhận dạng không còn là dữ liệu cá nhân.
+
+2) NGUYÊN TẮC BẢO VỆ & XỬ LÝ
+• Mục đích rõ ràng, hợp pháp; thu thập tối thiểu; minh bạch.
+• Chính xác, cập nhật; lưu trữ trong thời hạn phù hợp.
+• Biện pháp bảo mật, an toàn; trách nhiệm giải trình.
+
+3) SỰ ĐỒNG Ý
+• Phải tự nguyện, biết rõ loại dữ liệu, mục đích, bên kiểm soát; thể hiện rõ ràng.
+• Im lặng/không phản hồi không phải là đồng ý. Có quyền rút lại hoặc hạn chế xử lý.
+Column 2 —— Quyền & Nghĩa vụ, Một số trường hợp đặc thù
+4) QUYỀN CỦA NGƯỜI DÂN (CHỦ THỂ DỮ LIỆU)
+• Được biết/thông báo; đồng ý/từ chối; rút lại đồng ý; hạn chế xử lý.
+• Truy cập, chỉnh sửa; yêu cầu xóa/hủy khi hết mục đích/thời hạn.
+• Khiếu nại/khởi kiện; yêu cầu bồi thường khi bị xâm phạm.
+
+5) NGHĨA VỤ CỦA CHỦ THỂ
+• Tự bảo vệ dữ liệu của mình; tôn trọng dữ liệu người khác; cung cấp thông tin chính xác; chấp hành pháp luật.
+
+6) KHÔNG CẦN ĐỒNG Ý (MỘT SỐ TRƯỜNG HỢP)
+• Cấp bách để bảo vệ tính mạng, sức khỏe, quyền lợi hợp pháp.
+• Nhiệm vụ quản lý nhà nước, quốc phòng–an ninh; theo quy định pháp luật.
+
+7) LĨNH VỰC NHẠY CẢM (ví dụ)
+• Trẻ em/nhóm yếu thế: người đại diện thực hiện quyền; từ đủ 07 tuổi, công bố thông tin riêng tư cần có đồng ý của trẻ và người đại diện.
+• Tài chính–ngân hàng/tín dụng: không chấm điểm tín dụng cá nhân nếu chưa có đồng ý; phải thông báo khi lộ, mất thông tin.
+• Quảng cáo/theo dõi trực tuyến: chỉ theo dõi khi có đồng ý; phải cho phép từ chối (cookies); không yêu cầu ảnh giấy tờ tùy thân để xác thực.
+ 
+Column 3 —Chuyển dữ liệu ra nước ngoài, Chế tài, Hiệu lực
+ 8) CHUYỂN DỮ LIỆU XUYÊN BIÊN GIỚI
+• Lập Hồ sơ đánh giá tác động (60 ngày kể từ ngày bắt đầu chuyển, trừ trường hợp được miễn).
+• Có thể bị kiểm tra định kỳ/đột xuất; có thể bị yêu cầu ngừng nếu ảnh hưởng quốc phòng–an ninh.
+
+9) CHẾ TÀI XỬ LÝ VI PHẠM
+• Mua bán dữ liệu: phạt tới 10 lần khoản thu bất hợp pháp.
+• Vi phạm chuyển dữ liệu xuyên biên giới: phạt tới 5% doanh thu năm trước (tổ chức).
+• Vi phạm khác: phạt tới 3 tỷ đồng (tổ chức); có thể truy cứu hình sự, bồi thường thiệt hại.
+
+10) HIỆU LỰC & CHUYỂN TIẾP
+• Hiệu lực: 01/01/2026.
+• Doanh nghiệp nhỏ/khởi nghiệp: có thể được lựa chọn thực hiện một số điều khoản trong 5 năm đầu (theo luật).
+• Hoạt động/đồng ý/hồ sơ theo Nghị định 13/2023/NĐ-CP trước ngày hiệu lực: tiếp tục giá trị, cập nhật theo luật mới khi áp dụng.
+
+
+Footer: “Nguồn: Văn bản luật chính thức. Bản tóm lược phổ biến pháp luật, không thay thế tư vấn pháp lý..”
+ Typography: Large, highly legible text; bold headings; bullet points; simple icons (security shield, padlock, globe, scales of justice, user figure, chart…).
+ Output: One crisp image at 7874 × 3937 px (outdoor print), light background, bold text, ample whitespace.
+
